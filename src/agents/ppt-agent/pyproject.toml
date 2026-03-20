@@ -1,0 +1,15 @@
+[project]
+name = "ppt-agent"
+version = "0.1.0"
+description = "Presentation generation agent using GitHub Copilot SDK"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "github-copilot-sdk",
+    "python-pptx",
+    "python-dotenv",
+    "uvicorn",
+]
+
+[tool.uv]
+package = false

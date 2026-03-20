@@ -1,0 +1,14 @@
+[project]
+name = "blog-agent"
+version = "0.1.0"
+description = "Blog generation agent using GitHub Copilot SDK"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "github-copilot-sdk",
+    "python-dotenv",
+    "uvicorn",
+]
+
+[tool.uv]
+package = false

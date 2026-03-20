@@ -1,0 +1,15 @@
+[project]
+name = "orchestrator"
+version = "0.1.0"
+description = "A2A multi-agent orchestrator"
+requires-python = ">=3.12"
+dependencies = [
+    "a2a-sdk>=0.2.0",
+    "agent-framework==1.0.0b251120",
+    "agent-framework-a2a==1.0.0b251120",
+    "httpx",
+    "python-dotenv",
+]
+
+[tool.uv]
+package = false
